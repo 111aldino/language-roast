@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "JavaScript: 'this' is whoever called you last, arrow functions keep the ex, and bind() is couples therapy for functions.";
+  "JavaScript: 'this' is whoever called last, arrows cling to the ex, and bind() is couples therapy so functions finally commit.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
